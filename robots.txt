@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://passtheshift.github.io/sitemap.xml
